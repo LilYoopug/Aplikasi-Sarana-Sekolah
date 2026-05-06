@@ -1,5 +1,7 @@
 # Sistem Pengaduan Siswa
 
+**Dikembangkan oleh: Fauzan Habibi Rahman**
+
 Aplikasi web untuk mengelola pengaduan dan aspirasi siswa di lingkungan sekolah. Sistem ini memungkinkan siswa untuk melaporkan masalah terkait fasilitas, kebersihan, keamanan, akademik, dan kategori lainnya, serta memungkinkan admin untuk mengelola dan memberikan feedback atas setiap pengaduan.
 
 ## 📋 Fitur Utama
@@ -290,12 +292,6 @@ error_reporting = E_ALL
 ## 📞 Support
 
 Untuk pertanyaan atau masalah, silakan buat issue atau hubungi administrator sistem.
-
----
-
-## 👨‍💻 Developer
-
-**Fauzan Habibi Rahman**
 
 ---
 
