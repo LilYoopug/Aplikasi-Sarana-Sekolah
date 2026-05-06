@@ -293,6 +293,12 @@ Untuk pertanyaan atau masalah, silakan buat issue atau hubungi administrator sis
 
 ---
 
+## 👨‍💻 Developer
+
+**Fauzan Habibi Rahman**
+
+---
+
 **Versi**: 1.0  
 **Tanggal**: April 2026  
 **PHP Version**: 8.0+  
