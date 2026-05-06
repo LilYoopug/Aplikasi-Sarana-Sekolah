@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Laporan Pengaduan Siswa</title>
+</head>
+<body>
+
+    <h1>Laporan Pengaduan Siswa</h1>
+
+    <!-- Filter -->
+    <form method="GET">
+        <label>Dari Tanggal:</label>
+        <input type="date" name="dari">
+
+        <label>Sampai Tanggal:</label>
+        <input type="date" name="sampai">
+
+        <label>Status:</label>
+        <select name="status">
+            <option value="">Semua</option>
+            <option value="Menunggu">Menunggu</option>
+            <option value="Proses">Proses</option>
+            <option value="Selesai">Selesai</option>
+        </select>
+
+        <label>Kategori:</label>
+        <select name="kategori">
+            <option value="">Semua</option>
+            <!-- diisi dari database -->
+        </select>
+
+        <button type="submit">Filter</button>
+        <button type="button" onclick="window.print()">Cetak</button>
+    </form>
+
+    <hr>
+
+    <!-- Ringkasan -->
+    <p>Total Pengaduan: <strong>0</strong></p>
+    <p>Menunggu: <strong>0</strong></p>
+    <p>Proses: <strong>0</strong></p>
+    <p>Selesai: <strong>0</strong></p>
+
+    <hr>
+
+    <!-- Tabel Laporan -->
+    <table border="1">
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>NIS</th>
+                <th>Nama Siswa</th>
+                <th>Kategori</th>
+                <th>Lokasi</th>
+                <th>Tanggal</th>
+                <th>Status</th>
+                <th>Feedback</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>12345</td>
+                <td>Nama Siswa</td>
+                <td>Fasilitas</td>
+                <td>Kelas 10A</td>
+                <td>01/01/2025</td>
+                <td>Selesai</td>
+                <td>Ada</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
